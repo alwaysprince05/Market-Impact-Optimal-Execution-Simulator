@@ -1,7 +1,7 @@
 
 # Market Impact & Optimal Execution Simulator
 
-**Creator/Dev:** tubakhxn
+**Creator/Dev:** alwaysprince05
 <img width="2991" height="1626" alt="market" src="https://github.com/user-attachments/assets/27fca01f-a1dd-49dd-a7d3-6712e3605468" />
 
 ## What is this project about?
